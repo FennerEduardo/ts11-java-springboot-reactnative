@@ -51,6 +51,17 @@ public class RuntimeConfiguration {
         return new CommandService(connections, "public");
     }
 
+    @Bean
+    public AccountService accountService(ConnectionFactory connections) {
+        return new AccountService(connections, "public");
+    }
+
+    /** The first administrator (GHK_ADMIN_EMAIL / GHK_ADMIN_PASSWORD) of the identity service, once the tables exist. */
+    @Bean
+    public org.springframework.boot.ApplicationRunner bootstrapAdmin(AccountService accounts) {
+        return args -> accounts.bootstrapAdmin();
+    }
+
     /** Publishes the outbox every 1000 ms when a broker is configured (Broker: GHK_BROKER, AMQP_URL, PUBSUB_*). */
     @Component
     public static class OutboxRelayWorker implements DisposableBean {
