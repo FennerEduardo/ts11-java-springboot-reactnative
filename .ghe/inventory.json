@@ -185,9 +185,9 @@
     {
       "filePath": "pom.xml",
       "type": "config",
-      "checksum": "3a6b66572f8be770452d793d58024bbd22a85507c05f48ce220e0fb725c27387",
+      "checksum": "018d960c11cc4959ba0239954fd97e4314cb47e34162e1b48f05b3b44cae7648",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-01T23:27:52.832Z"
+      "generatedAt": "2026-12-08T17:43:45.728Z"
     },
     {
       "filePath": "prompts/backend-agent.md",
@@ -220,9 +220,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/api/ContractExceptionHandlers.java",
       "type": "test",
-      "checksum": "308ca86266361980807a28c7f6e6d7098111889a0f82281effc101f693ff1076",
+      "checksum": "24d7b30f38fb08abfcfe24d5018e33243fc6c11c895b1995f4cc68b2cc05e01c",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-11-28T09:47:39.569Z"
+      "generatedAt": "2026-12-08T17:43:45.728Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/api/HealthController.java",
@@ -309,13 +309,6 @@
       "generatedAt": "2026-11-28T09:47:39.569Z"
     },
     {
-      "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/AccountService.java",
-      "type": "test",
-      "checksum": "236fce5c9825edd84aa0b7059317eee2a13fd204558635704def2bba4cfce89b",
-      "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-11-26T12:42:51.585Z"
-    },
-    {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/Broker.java",
       "type": "test",
       "checksum": "ab4ecc9034276a86f4c391e86ea409a89260d2c538858ae2a365a997c33173d3",
@@ -332,9 +325,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/CommandService.java",
       "type": "test",
-      "checksum": "ad06f2dc1989517a14fe5b60cee5b3165c267b555013e6b5aafd82efa806059d",
+      "checksum": "16fe557a3bcb0d7e0cda26bf47e2695c5c3d7eadd6a2289b364cf2c5c2ad6932",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-11-28T09:47:39.569Z"
+      "generatedAt": "2026-12-08T17:43:45.728Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/ConnectionFactory.java",
@@ -402,9 +395,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/RuntimeConfiguration.java",
       "type": "test",
-      "checksum": "006b70a9e912052dee85f5987517a66947a2252f4d91ca0af6795c189c328190",
+      "checksum": "6e041449e94cb208b4c3b840cd392b68f0b38167db5aa41a84e61778d61a776d",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-11-28T09:47:39.569Z"
+      "generatedAt": "2026-12-08T17:43:45.728Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/SagaOrchestrator.java",
