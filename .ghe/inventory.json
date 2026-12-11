@@ -1,6 +1,6 @@
 {
   "version": "2",
-  "cliVersion": "3.7.0",
+  "cliVersion": "3.8.0",
   "features": {
     "features/react_native_reactive_order.feature": {
       "checksum": "07c9270d8d6d46850746db952c5d1931d75edcf8f53c180e07e216622b31824b",
@@ -66,9 +66,9 @@
     {
       "filePath": "docker-compose.yml",
       "type": "config",
-      "checksum": "b4fbaa0064010df361cd2f8dc26a1ef79a50347b308f276d541a50cc97f3d7b1",
+      "checksum": "988118270129502268941206acfe8c383b72aa947c8f0bd2d54af06d3e28c834",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-01T23:27:52.832Z"
+      "generatedAt": "2026-12-11T01:42:45.857Z"
     },
     {
       "filePath": "Dockerfile",
@@ -190,32 +190,18 @@
       "generatedAt": "2026-12-08T17:43:45.728Z"
     },
     {
-      "filePath": "prompts/backend-agent.md",
+      "filePath": "prompts/react-native-reactive-order/brief.md",
       "type": "prompt",
-      "checksum": "8eeea105a347b48cec0f8777ea94f8b6ef6f5677dd3699742700a2713ef0d4b0",
+      "checksum": "b10f02bc106a484bead3a8ab3b33889b1e036c19c984c85870a6203b3eedbd09",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-10-25T05:33:19.053Z"
-    },
-    {
-      "filePath": "prompts/domain-agent.md",
-      "type": "prompt",
-      "checksum": "d5238cfe03caa1514f674c49bb62baadb9e14dc23c912d2d05623c8336ee14fb",
-      "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-10-25T05:33:19.053Z"
-    },
-    {
-      "filePath": "prompts/qa-agent.md",
-      "type": "prompt",
-      "checksum": "b548a207cf10c317fd26c10f7ab29ff1ddfaafc52931cfbff97cff03042fb0ca",
-      "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-10-25T05:33:19.053Z"
+      "generatedAt": "2026-12-11T01:42:45.857Z"
     },
     {
       "filePath": "seed.sql",
       "type": "fixture",
-      "checksum": "8ba76b3a82c0b393017c3430227bd1805d3586ed757239fdc90cc0372e97efd1",
+      "checksum": "c6edf1aef387f5946ea47fc9b6b9ebbc0f122a5538d58ce3319bc042ad104cb7",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-10-25T05:33:19.053Z"
+      "generatedAt": "2026-12-11T01:42:45.857Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/api/ContractExceptionHandlers.java",
@@ -325,9 +311,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/CommandService.java",
       "type": "test",
-      "checksum": "16fe557a3bcb0d7e0cda26bf47e2695c5c3d7eadd6a2289b364cf2c5c2ad6932",
+      "checksum": "defd567b99a58e8981920e31ac4bfc96b14bc622ad6f6f2386473983aa919164",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-08T17:43:45.728Z"
+      "generatedAt": "2026-12-11T01:42:45.857Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/ConnectionFactory.java",
@@ -437,9 +423,9 @@
     {
       "filePath": "src/test/java/com/example/transactionalsystemjavareactnative/api/TransaccionReactivaConSpringWebFluxYReactNativeHttpIntegrationTest.java",
       "type": "test",
-      "checksum": "f7539d62a6e8b24843b5493741ef8c7e5bee232038687019a61b530ac2d187ac",
+      "checksum": "635e11bff23678e7b26c5be8a515470a2f3981108a39c2050ef582e9351f046d",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-11-28T09:47:39.569Z"
+      "generatedAt": "2026-12-11T01:42:45.857Z"
     },
     {
       "filePath": "src/test/java/com/example/transactionalsystemjavareactnative/bdd/RunCucumberTest.java",
@@ -472,9 +458,9 @@
     {
       "filePath": "src/test/java/com/example/transactionalsystemjavareactnative/runtime/RuntimeIntegrationTest.java",
       "type": "test",
-      "checksum": "d9871055f887413f9fb7661ebe928d670d972c5ec9be3f08e8821894a1279dd2",
+      "checksum": "102ef6184d7d38aab8f2d19415c705c58180839faec5e2ecc3a3cb0213be80a3",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-11-28T09:47:39.569Z"
+      "generatedAt": "2026-12-11T01:42:45.857Z"
     }
   ],
   "executions": []

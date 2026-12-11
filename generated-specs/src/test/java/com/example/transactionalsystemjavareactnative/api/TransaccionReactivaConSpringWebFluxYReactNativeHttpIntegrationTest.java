@@ -132,9 +132,9 @@ class TransaccionReactivaConSpringWebFluxYReactNativeHttpIntegrationTest {
     }
 
     @Test
-    void mapsDomainValidationErrorsTo422() throws Exception {
+    void answers404ToAnUnknownCommand() throws Exception {
         String path = "/api/v1/transaccion-reactiva-con-spring-web-flux-y-react-native/" + UUID.randomUUID() + "/no_such_command";
-        assertEquals(422, post(path, Map.of("Authorization", bearer(Map.of(JwtTenantFilter.TENANT_CLAIM, "acme")))).statusCode());
+        assertEquals(404, post(path, Map.of("Authorization", bearer(Map.of(JwtTenantFilter.TENANT_CLAIM, "acme")))).statusCode());
     }
 
     @Test

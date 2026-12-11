@@ -88,11 +88,17 @@ public class CommandService {
      * Runs a command and records its RED metrics (K-11): ghk.commands (count, by aggregate.type, command and outcome:
      * created, replayed, in_progress, rejected, forbidden, not_found, error) and ghk.command.duration (seconds).
      */
+    /** 3.8.0 S-07: an Idempotency-Key replays only the same command on the same aggregate. */
+    private static Request scoped(Request r) {
+        if (r.idempotencyKey() == null || r.idempotencyKey().isBlank()) return r;
+        return new Request(r.tenantId(), r.aggregateId(), r.command(), r.payload(), r.type() + "|" + r.aggregateId() + "|" + r.command() + "|" + r.idempotencyKey(), r.traceparent(), r.aggregateType(), r.caller());
+    }
+
     public Result handle(Request request) throws SQLException {
         long started = System.nanoTime();
         String outcome = "error";
         try {
-            Result result = run(request);
+            Result result = run(scoped(request));
             outcome = result.status().replace('-', '_');
             return result;
         } catch (Contracts.ForbiddenException e) {
@@ -229,7 +235,7 @@ public class CommandService {
         TransaccionReactivaConSpringWebFluxYReactNativeCommand cmd = new TransaccionReactivaConSpringWebFluxYReactNativeCommand(id, payload);
         TransaccionReactivaConSpringWebFluxYReactNativeDomainEvent event = switch (command) {
             case "process_transaccion_reactiva_con_spring_web_flux_y_react_native" -> aggregate.processTransaccionReactivaConSpringWebFluxYReactNative(cmd);
-            default -> throw new DomainValidationException("Unknown command " + command);
+            default -> throw new Contracts.NotFoundException("Unknown command " + command);
         };
         return new Applied(aggregate.getState().name(), aggregate.getVersion(), event.type().name(), event.version(), event);
     }
