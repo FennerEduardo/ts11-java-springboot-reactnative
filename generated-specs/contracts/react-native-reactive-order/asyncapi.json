@@ -84,8 +84,14 @@
               },
               "payload": {
                 "type": "object",
-                "properties": {},
-                "required": []
+                "properties": {
+                  "reactiveorderpayload": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "reactiveorderpayload"
+                ]
               }
             },
             "required": [

@@ -65,7 +65,11 @@
               "schema": {
                 "type": "object",
                 "additionalProperties": true,
-                "properties": {}
+                "properties": {
+                  "reactiveorderpayload": {
+                    "type": "boolean"
+                  }
+                }
               }
             }
           }

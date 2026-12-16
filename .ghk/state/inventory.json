@@ -1,4 +1,5 @@
 {
+  "$schema": "https://unpkg.com/gherkin-ai@3.8/schemas/state/inventory.schema.json",
   "version": "2",
   "cliVersion": "3.8.0",
   "features": {
@@ -6,10 +7,10 @@
       "checksum": "07c9270d8d6d46850746db952c5d1931d75edcf8f53c180e07e216622b31824b",
       "contracts": {
         "contracts/react-native-reactive-order/ADR-TransaccionReactivaConSpringWebFluxYReactNative.md": "68008f198afa832b0332c5591bca1e59eb8ebd90a4274dfb4bfabaf8ef54cb45",
-        "contracts/react-native-reactive-order/openapi.json": "757658f427f20909a49ec630296c15ad226d0cad3cb5764c6f660bcb1bb3ca6b",
-        "openapi.json": "b75dfae8b126009a0070b447beb0f63f5bcde74bb93d31a2f47e62327d9caeaa",
-        "contracts/react-native-reactive-order/asyncapi.json": "7da6c09aaa68eee2f592c69a1b89521c18ff6087982d6e5c1596fdc01f5abbd2",
-        "asyncapi.json": "da8989e45f079223c453a48fb66eed329aaa2baa76a0da133e7b21c910bc8180"
+        "contracts/react-native-reactive-order/openapi.json": "7382d2f4369112c581d90602e3a8bf5ff3840fe0135559ee8795d0011cb35fda",
+        "openapi.json": "6e412021852dafdf65ceb53d8f8dea440e58167eeb70d80f113704bd98155b39",
+        "contracts/react-native-reactive-order/asyncapi.json": "e905e0d38afab616b023612aedea5ba91a9869151b3864631463a9a0dc10e8dd",
+        "asyncapi.json": "7218a62bc1fb2e26ea441b5593cbf6207fc5301e659606872f4e69a79f274d79"
       }
     }
   },
@@ -17,9 +18,9 @@
     {
       "filePath": ".dockerignore",
       "type": "test",
-      "checksum": "e017cb79f67ece5011e46bcfeb6958bf53f64cb2159ec6bd92283a37c9e71de2",
+      "checksum": "3ab95699f5d696b274635661988a00515fcd62ca1af8a2df71823032ca3ec9b7",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-10-25T05:33:19.053Z"
+      "generatedAt": "2026-12-16T03:44:21.582Z"
     },
     {
       "filePath": ".env.example",
@@ -38,9 +39,9 @@
     {
       "filePath": "asyncapi.json",
       "type": "contract",
-      "checksum": "da8989e45f079223c453a48fb66eed329aaa2baa76a0da133e7b21c910bc8180",
+      "checksum": "7218a62bc1fb2e26ea441b5593cbf6207fc5301e659606872f4e69a79f274d79",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-10-25T05:33:19.053Z"
+      "generatedAt": "2026-12-16T03:44:21.582Z"
     },
     {
       "filePath": "contracts/react-native-reactive-order/ADR-TransaccionReactivaConSpringWebFluxYReactNative.md",
@@ -52,16 +53,16 @@
     {
       "filePath": "contracts/react-native-reactive-order/asyncapi.json",
       "type": "contract",
-      "checksum": "7da6c09aaa68eee2f592c69a1b89521c18ff6087982d6e5c1596fdc01f5abbd2",
+      "checksum": "e905e0d38afab616b023612aedea5ba91a9869151b3864631463a9a0dc10e8dd",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-10-25T05:33:19.053Z"
+      "generatedAt": "2026-12-16T03:44:21.582Z"
     },
     {
       "filePath": "contracts/react-native-reactive-order/openapi.json",
       "type": "openapi",
-      "checksum": "757658f427f20909a49ec630296c15ad226d0cad3cb5764c6f660bcb1bb3ca6b",
+      "checksum": "7382d2f4369112c581d90602e3a8bf5ff3840fe0135559ee8795d0011cb35fda",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-08T06:47:28.003Z"
+      "generatedAt": "2026-12-16T03:44:21.582Z"
     },
     {
       "filePath": "docker-compose.yml",
@@ -178,9 +179,9 @@
     {
       "filePath": "openapi.json",
       "type": "openapi",
-      "checksum": "b75dfae8b126009a0070b447beb0f63f5bcde74bb93d31a2f47e62327d9caeaa",
+      "checksum": "6e412021852dafdf65ceb53d8f8dea440e58167eeb70d80f113704bd98155b39",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-08T06:47:28.003Z"
+      "generatedAt": "2026-12-16T03:44:21.582Z"
     },
     {
       "filePath": "pom.xml",
@@ -192,9 +193,9 @@
     {
       "filePath": "prompts/react-native-reactive-order/brief.md",
       "type": "prompt",
-      "checksum": "b10f02bc106a484bead3a8ab3b33889b1e036c19c984c85870a6203b3eedbd09",
+      "checksum": "62932b5d83c3842ee8d41e2c298db9f803004ebda8009127a779e66311e4fbaa",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-11T01:42:45.857Z"
+      "generatedAt": "2026-12-16T03:44:21.582Z"
     },
     {
       "filePath": "seed.sql",
@@ -437,9 +438,9 @@
     {
       "filePath": "src/test/java/com/example/transactionalsystemjavareactnative/bdd/TransaccionReactivaConSpringWebFluxYReactNativeSteps.java",
       "type": "test",
-      "checksum": "8c7c88c3588f0159f6f92c7ae532aec6504c9974cf35ab2da79991c41e7bde96",
+      "checksum": "00e432e549b4038a2f8ece7633d89a617615cda8692f05248081b393fb8de845",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-11-26T12:42:51.585Z"
+      "generatedAt": "2026-12-16T03:44:21.582Z"
     },
     {
       "filePath": "src/test/java/com/example/transactionalsystemjavareactnative/domain/TransaccionReactivaConSpringWebFluxYReactNativeAggregateTest.java",
