@@ -24,7 +24,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 @RequestMapping("/api/v1/transaccion-reactiva-con-spring-web-flux-y-react-native")
 public class TransaccionReactivaConSpringWebFluxYReactNativeController {
-    private static final Map<String, HttpStatus> STATUS = Map.of("created", HttpStatus.ACCEPTED, "replayed", HttpStatus.OK, "in-progress", HttpStatus.CONFLICT);
+    private static final Map<String, HttpStatus> STATUS = Map.of("created", HttpStatus.ACCEPTED, "replayed", HttpStatus.OK, "in-progress", HttpStatus.CONFLICT, "key-reused", HttpStatus.UNPROCESSABLE_ENTITY);
     private final CommandService commands;
 
     public TransaccionReactivaConSpringWebFluxYReactNativeController(CommandService commands) {
@@ -46,6 +46,10 @@ public class TransaccionReactivaConSpringWebFluxYReactNativeController {
         // RFC 9457: a request still in progress is a problem, not a command result.
         if ("in-progress".equals(result.status()) && Problems.problem()) {
             return ContractExceptionHandlers.problem(request, 409, "A request with this Idempotency-Key is still in progress", "IDEMPOTENCY_IN_PROGRESS", null);
+        }
+        // 3.8.0 PD-02: the same Idempotency-Key with another body.
+        if ("key-reused".equals(result.status()) && Problems.problem()) {
+            return ContractExceptionHandlers.problem(request, 422, "This Idempotency-Key was used with another request body", "IDEMPOTENCY_KEY_REUSED", null);
         }
         return ResponseEntity.status(STATUS.getOrDefault(result.status(), HttpStatus.OK)).body(result);
     }
@@ -78,6 +82,22 @@ public class TransaccionReactivaConSpringWebFluxYReactNativeController {
         return commands.get(tenantId, "TransaccionReactivaConSpringWebFluxYReactNative", id, caller)
             .<ResponseEntity<?>>map(ResponseEntity::ok)
             .orElseGet(() -> ContractExceptionHandlers.problem(request, 404, "TransaccionReactivaConSpringWebFluxYReactNative " + id + " was not found", "NOT_FOUND", null));
+    }
+
+    /** A named query of the feature (3.8.0 PD-05): none. */
+    @GetMapping("/queries/{name}")
+    public ResponseEntity<?> query(
+        @PathVariable("name") String name,
+        @RequestParam Map<String, String> query,
+        @RequestAttribute(JwtTenantFilter.TENANT_ATTRIBUTE) String tenantId,
+        @RequestAttribute(JwtTenantFilter.CALLER_ATTRIBUTE) Contracts.Caller caller,
+        @RequestAttribute(JwtTenantFilter.ANONYMOUS_ATTRIBUTE) Boolean anonymous,
+        HttpServletRequest request
+    ) throws SQLException {
+        if (anonymous && !java.util.Set.of().contains(name)) return unauthorized(request);
+        Map<String, String> filters = new HashMap<>();
+        query.forEach((k, v) -> { if (!k.equals("page") && !k.equals("size") && v != null && !v.isEmpty()) filters.put(k, v); });
+        return ResponseEntity.ok(commands.query(tenantId, "TransaccionReactivaConSpringWebFluxYReactNative", name, filters, parse(query.get("page"), 1), parse(query.get("size"), 20), caller));
     }
 
     private static ResponseEntity<?> unauthorized(HttpServletRequest request) {

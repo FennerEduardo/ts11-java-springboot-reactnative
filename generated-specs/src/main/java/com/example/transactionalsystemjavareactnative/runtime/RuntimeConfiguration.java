@@ -51,6 +51,21 @@ public class RuntimeConfiguration {
         return new CommandService(connections, "public");
     }
 
+    /** The scheduled commands of the features (Scheduler); GHK_SCHEDULER=false turns them off. */
+    @Component
+    public static class SchedulerWorker implements DisposableBean {
+        private final AutoCloseable scheduler;
+
+        public SchedulerWorker(CommandService commands) {
+            this.scheduler = Scheduler.start(commands);
+        }
+
+        @Override
+        public void destroy() throws Exception {
+            scheduler.close();
+        }
+    }
+
     /** Publishes the outbox every 1000 ms when a broker is configured (Broker: GHK_BROKER, AMQP_URL, PUBSUB_*). */
     @Component
     public static class OutboxRelayWorker implements DisposableBean {

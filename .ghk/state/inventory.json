@@ -7,8 +7,8 @@
       "checksum": "07c9270d8d6d46850746db952c5d1931d75edcf8f53c180e07e216622b31824b",
       "contracts": {
         "contracts/react-native-reactive-order/ADR-TransaccionReactivaConSpringWebFluxYReactNative.md": "68008f198afa832b0332c5591bca1e59eb8ebd90a4274dfb4bfabaf8ef54cb45",
-        "contracts/react-native-reactive-order/openapi.json": "7382d2f4369112c581d90602e3a8bf5ff3840fe0135559ee8795d0011cb35fda",
-        "openapi.json": "6e412021852dafdf65ceb53d8f8dea440e58167eeb70d80f113704bd98155b39",
+        "contracts/react-native-reactive-order/openapi.json": "f4ade182e94eb3d6350a74d07b2c51b18dfdfaf6a5cb1768458ebe6bb58ccc13",
+        "openapi.json": "4faccd685a7beaad48676f23e6c25f9a5420586eaee95f82c42c3d67134136e3",
         "contracts/react-native-reactive-order/asyncapi.json": "e905e0d38afab616b023612aedea5ba91a9869151b3864631463a9a0dc10e8dd",
         "asyncapi.json": "7218a62bc1fb2e26ea441b5593cbf6207fc5301e659606872f4e69a79f274d79"
       }
@@ -60,9 +60,9 @@
     {
       "filePath": "contracts/react-native-reactive-order/openapi.json",
       "type": "openapi",
-      "checksum": "7382d2f4369112c581d90602e3a8bf5ff3840fe0135559ee8795d0011cb35fda",
+      "checksum": "f4ade182e94eb3d6350a74d07b2c51b18dfdfaf6a5cb1768458ebe6bb58ccc13",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-16T03:44:21.582Z"
+      "generatedAt": "2026-12-17T15:05:39.855Z"
     },
     {
       "filePath": "docker-compose.yml",
@@ -179,9 +179,9 @@
     {
       "filePath": "openapi.json",
       "type": "openapi",
-      "checksum": "6e412021852dafdf65ceb53d8f8dea440e58167eeb70d80f113704bd98155b39",
+      "checksum": "4faccd685a7beaad48676f23e6c25f9a5420586eaee95f82c42c3d67134136e3",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-16T03:44:21.582Z"
+      "generatedAt": "2026-12-17T15:05:39.855Z"
     },
     {
       "filePath": "pom.xml",
@@ -228,9 +228,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/api/TransaccionReactivaConSpringWebFluxYReactNativeController.java",
       "type": "test",
-      "checksum": "a9ef9473dd4ab92e9880947155588f7046771bd013249dab73e3ab9bd0e6d355",
+      "checksum": "164f2f4072d83c3bd7e85b54219971e243d48c7cb1cc2fd6081242ae198bd746",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-08T06:47:28.003Z"
+      "generatedAt": "2026-12-17T15:05:39.855Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/Application.java",
@@ -312,9 +312,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/CommandService.java",
       "type": "test",
-      "checksum": "defd567b99a58e8981920e31ac4bfc96b14bc622ad6f6f2386473983aa919164",
+      "checksum": "3c470a0346f89fe6e5b00ba22224c11873a1181f68bb2b11ee80e7fabf76fc20",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-11T01:42:45.857Z"
+      "generatedAt": "2026-12-17T15:05:39.855Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/ConnectionFactory.java",
@@ -326,9 +326,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/Contracts.java",
       "type": "test",
-      "checksum": "3bc2a926428d792c8440e3caf3d0c9e2e9d18c27d0fc27d5cfb2e11c1d59d1bc",
+      "checksum": "60a6014e3324f15d50854af8eeb9633fe1a4a9ca1ceb3af4282772b4037de118",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-11-28T09:47:39.569Z"
+      "generatedAt": "2026-12-17T15:05:39.855Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/EventPublisher.java",
@@ -382,9 +382,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/RuntimeConfiguration.java",
       "type": "test",
-      "checksum": "6e041449e94cb208b4c3b840cd392b68f0b38167db5aa41a84e61778d61a776d",
+      "checksum": "9f14598a7d601d57834de79a90f313bd9784cd0b1f8bee4b9c2dea7acebe5da3",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-08T17:43:45.728Z"
+      "generatedAt": "2026-12-17T15:05:39.855Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/SagaOrchestrator.java",
@@ -392,6 +392,13 @@
       "checksum": "f4139fa2d0a040e32cb5dc0b2768ae76a02a060446c24bc7f35a011c3bb15f0f",
       "feature": "features/react_native_reactive_order.feature",
       "generatedAt": "2026-10-25T05:33:19.053Z"
+    },
+    {
+      "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/Scheduler.java",
+      "type": "test",
+      "checksum": "c10a646c9e6a088316c9111f4746242b526977223321d8d7f75b473d55ce28ff",
+      "feature": "features/react_native_reactive_order.feature",
+      "generatedAt": "2026-12-17T15:05:39.855Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/Schema.java",
@@ -459,9 +466,16 @@
     {
       "filePath": "src/test/java/com/example/transactionalsystemjavareactnative/runtime/RuntimeIntegrationTest.java",
       "type": "test",
-      "checksum": "102ef6184d7d38aab8f2d19415c705c58180839faec5e2ecc3a3cb0213be80a3",
+      "checksum": "ddd7fb552dfba094e5d32b4324004e321d05367f86089751dac3dd79c2549d7b",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-11T01:42:45.857Z"
+      "generatedAt": "2026-12-17T15:05:39.855Z"
+    },
+    {
+      "filePath": "src/test/java/com/example/transactionalsystemjavareactnative/runtime/SchedulerTest.java",
+      "type": "test",
+      "checksum": "8c87a8102e0b886be3b6b8a5fa64117f07f0b56d21672cf3ea91b2b8c559c127",
+      "feature": "features/react_native_reactive_order.feature",
+      "generatedAt": "2026-12-17T15:05:39.855Z"
     }
   ],
   "executions": []
