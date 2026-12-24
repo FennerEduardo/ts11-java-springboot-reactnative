@@ -1,16 +1,16 @@
 {
-  "$schema": "https://unpkg.com/gherkin-ai@3.8/schemas/state/inventory.schema.json",
+  "$schema": "https://unpkg.com/gherkin-ai@3.9/schemas/state/inventory.schema.json",
   "version": "2",
-  "cliVersion": "3.8.0",
+  "cliVersion": "3.9.0",
   "features": {
     "features/react_native_reactive_order.feature": {
       "checksum": "07c9270d8d6d46850746db952c5d1931d75edcf8f53c180e07e216622b31824b",
       "contracts": {
         "contracts/react-native-reactive-order/ADR-TransaccionReactivaConSpringWebFluxYReactNative.md": "68008f198afa832b0332c5591bca1e59eb8ebd90a4274dfb4bfabaf8ef54cb45",
-        "contracts/react-native-reactive-order/openapi.json": "f4ade182e94eb3d6350a74d07b2c51b18dfdfaf6a5cb1768458ebe6bb58ccc13",
-        "openapi.json": "4faccd685a7beaad48676f23e6c25f9a5420586eaee95f82c42c3d67134136e3",
-        "contracts/react-native-reactive-order/asyncapi.json": "e905e0d38afab616b023612aedea5ba91a9869151b3864631463a9a0dc10e8dd",
-        "asyncapi.json": "7218a62bc1fb2e26ea441b5593cbf6207fc5301e659606872f4e69a79f274d79"
+        "contracts/react-native-reactive-order/openapi.json": "a9bbd938ea5a1d66cbe5e158180e957f36337ba01476b4dd04abfbca898d19e3",
+        "openapi.json": "8af85c40d9285d20115960754d271e83409fbde7b9bcd34b2b2da07b443fbfe0",
+        "contracts/react-native-reactive-order/asyncapi.json": "124235e1d40347ecc3eca7d157d3be6c44645098c85ad728ca1b793e4d9597ef",
+        "asyncapi.json": "cf7c5523efb727a5f35a9a01c165f9c458be71dbca7cf052471f91ca0b487a72"
       }
     }
   },
@@ -39,9 +39,9 @@
     {
       "filePath": "asyncapi.json",
       "type": "contract",
-      "checksum": "7218a62bc1fb2e26ea441b5593cbf6207fc5301e659606872f4e69a79f274d79",
+      "checksum": "cf7c5523efb727a5f35a9a01c165f9c458be71dbca7cf052471f91ca0b487a72",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-16T03:44:21.582Z"
+      "generatedAt": "2026-12-24T15:21:52.352Z"
     },
     {
       "filePath": "contracts/react-native-reactive-order/ADR-TransaccionReactivaConSpringWebFluxYReactNative.md",
@@ -53,23 +53,23 @@
     {
       "filePath": "contracts/react-native-reactive-order/asyncapi.json",
       "type": "contract",
-      "checksum": "e905e0d38afab616b023612aedea5ba91a9869151b3864631463a9a0dc10e8dd",
+      "checksum": "124235e1d40347ecc3eca7d157d3be6c44645098c85ad728ca1b793e4d9597ef",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-16T03:44:21.582Z"
+      "generatedAt": "2026-12-24T15:21:52.352Z"
     },
     {
       "filePath": "contracts/react-native-reactive-order/openapi.json",
       "type": "openapi",
-      "checksum": "f4ade182e94eb3d6350a74d07b2c51b18dfdfaf6a5cb1768458ebe6bb58ccc13",
+      "checksum": "a9bbd938ea5a1d66cbe5e158180e957f36337ba01476b4dd04abfbca898d19e3",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-17T15:05:39.855Z"
+      "generatedAt": "2026-12-24T15:21:52.352Z"
     },
     {
       "filePath": "docker-compose.yml",
       "type": "config",
-      "checksum": "988118270129502268941206acfe8c383b72aa947c8f0bd2d54af06d3e28c834",
+      "checksum": "bdb22a8621b63a41833d8eb2b09a58681e1d57aa6fa522594c451867f60d10f0",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-11T01:42:45.857Z"
+      "generatedAt": "2026-12-24T15:21:52.352Z"
     },
     {
       "filePath": "Dockerfile",
@@ -179,9 +179,9 @@
     {
       "filePath": "openapi.json",
       "type": "openapi",
-      "checksum": "4faccd685a7beaad48676f23e6c25f9a5420586eaee95f82c42c3d67134136e3",
+      "checksum": "8af85c40d9285d20115960754d271e83409fbde7b9bcd34b2b2da07b443fbfe0",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-17T15:05:39.855Z"
+      "generatedAt": "2026-12-24T15:21:52.352Z"
     },
     {
       "filePath": "pom.xml",
@@ -193,9 +193,9 @@
     {
       "filePath": "prompts/react-native-reactive-order/brief.md",
       "type": "prompt",
-      "checksum": "62932b5d83c3842ee8d41e2c298db9f803004ebda8009127a779e66311e4fbaa",
+      "checksum": "5965e89bacb4d95d4c0db3be0dfaea6e0f020a7e3dfaccd2b2dd2bf7bc682452",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-16T03:44:21.582Z"
+      "generatedAt": "2026-12-24T15:21:52.352Z"
     },
     {
       "filePath": "seed.sql",
@@ -326,9 +326,9 @@
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/Contracts.java",
       "type": "test",
-      "checksum": "60a6014e3324f15d50854af8eeb9633fe1a4a9ca1ceb3af4282772b4037de118",
+      "checksum": "40ce9af14f16d04357bb38b31db87b9656773368801ae727b3d911d157e1000e",
       "feature": "features/react_native_reactive_order.feature",
-      "generatedAt": "2026-12-17T15:05:39.855Z"
+      "generatedAt": "2026-12-24T15:21:52.352Z"
     },
     {
       "filePath": "src/main/java/com/example/transactionalsystemjavareactnative/runtime/EventPublisher.java",

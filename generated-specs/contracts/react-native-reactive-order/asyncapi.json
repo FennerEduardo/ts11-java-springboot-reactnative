@@ -85,12 +85,12 @@
               "payload": {
                 "type": "object",
                 "properties": {
-                  "reactiveorderpayload": {
+                  "ReactiveOrderPayload": {
                     "type": "string"
                   }
                 },
                 "required": [
-                  "reactiveorderpayload"
+                  "ReactiveOrderPayload"
                 ]
               }
             },
